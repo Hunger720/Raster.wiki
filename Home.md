@@ -21,3 +21,8 @@ Welcome to the Raster wiki!
 ![input](https://github.com/Hunger720/Raster/blob/master/triangle.png)
 * 输出
 ![input](https://github.com/Hunger720/Raster/blob/master/triangle_pixels.png)
+
+
+## 项目依赖
++ Eigen
++ OpenMesh
