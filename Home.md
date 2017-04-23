@@ -1,6 +1,6 @@
 Welcome to the Raster wiki!
 
-#A Software Raster
+#A Software Raster#
 <br>
 <br>
 <br>
