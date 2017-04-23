@@ -10,7 +10,9 @@ Welcome to the Raster wiki!
 [重心坐标](http://www.baike.com/wiki/%E9%87%8D%E5%BF%83%E5%9D%90%E6%A0%87)<br>
 [塞瓦定理](http://www.baike.com/wiki/%E5%A1%9E%E7%93%A6%E5%AE%9A%E7%90%86)
   
-
+  
+  
+  
 ## 输入输出
 示例程序输入一个obj文件，文件包含一个mesh（顶点坐标为屏幕坐标，即x，y是像素的位置）；输出一个obj文件，文件包含光栅化得到的像素信息（对深度进行插值）。
 
