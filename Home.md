@@ -11,7 +11,7 @@ A Software Raster
 
 质心坐标系
 -
-[重新坐标](http://www.baike.com/wiki/%E9%87%8D%E5%BF%83%E5%9D%90%E6%A0%87)
+[重新坐标](http://www.baike.com/wiki/%E9%87%8D%E5%BF%83%E5%9D%90%E6%A0%87)\<br>
 [塞瓦定理](http://www.baike.com/wiki/%E5%A1%9E%E7%93%A6%E5%AE%9A%E7%90%86)
 
 
