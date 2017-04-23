@@ -1,6 +1,6 @@
 Welcome to the Raster wiki!
 
-#A Software Raster
+A Software Raster
 
 因为最近项目需要，写了一个简单的光栅化渲染器。这个渲染器使用了计算质心坐标的算法来进行光栅化。
 
@@ -13,6 +13,6 @@ Welcome to the Raster wiki!
 -
 示例程序输入一个obj文件，文件包含一个mesh（顶点坐标为屏幕坐标，即x，y是像素的位置）；输出一个obj文件，文件包含光栅化得到的像素信息（对深度进行插值）。
 
-##图示
+图示
 *输入
 *输出
