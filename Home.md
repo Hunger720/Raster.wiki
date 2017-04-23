@@ -17,6 +17,7 @@ Welcome to the Raster wiki!
 示例程序输入一个obj文件，文件包含一个mesh（顶点坐标为屏幕坐标，即x，y是像素的位置）；输出一个obj文件，文件包含光栅化得到的像素信息（对深度进行插值）。
 
 ## 图示
-* 输入 <br>
+* 输入
 ![input](https://github.com/Hunger720/Raster/blob/master/triangle.png)
 * 输出
+![input](https://github.com/Hunger720/Raster/blob/master/triangle_pixels.png)
