@@ -4,6 +4,7 @@ Welcome to the Raster wiki!
   
 
 因为最近项目需要，写了一个简单的光栅化渲染器。这个渲染器使用了计算质心坐标的算法来进行光栅化。
+  
 
 ## 质心坐标系
 [重心坐标](http://www.baike.com/wiki/%E9%87%8D%E5%BF%83%E5%9D%90%E6%A0%87)<br>
