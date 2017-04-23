@@ -1,6 +1,6 @@
 Welcome to the Raster wiki!
 
-A Software Raster
+#A Software Raster
 
 因为最近项目需要，写了一个简单的光栅化渲染器。这个渲染器使用了计算质心坐标的算法来进行光栅化。
 
